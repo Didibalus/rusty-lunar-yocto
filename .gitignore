@@ -1,0 +1,11 @@
+# Cloned layers
+sources/poky/
+sources/meta-openembedded/
+sources/meta-raspberrypi/
+
+# Build artifacts
+build/
+tmp/
+sstate-cache/
+downloads/
+.cache/
